@@ -3,7 +3,7 @@ Welcome to the mortgage wiki!
 # 1 References
 
 ## 1.1 Codecogs
-Use this for generating html to render formulas in markdown: 
+Use this for generating html to render formulas in markdown:   
 https://www.codecogs.com/latex/eqneditor.php
 
 # 2 Formulae
